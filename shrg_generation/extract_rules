@@ -1,0 +1,57 @@
+#!/bin/bash
+
+BASE_DIR="$(dirname $(readlink -f $0))"
+export PYTHONPATH=$BASE_DIR:$PYTHONPATH
+
+DATE=$(date +%Y-%m-%d)
+
+# python3 scripts/extract_shrg_rules.py all.$DATE -rl -L cfg -S rm-_d || exit 1
+# python3 scripts/extract_shrg_rules.py all.$DATE -rl -L cfg -d lexicalized -S rm-_d || exit 1
+
+# python3 scripts/extract_shrg_rules.py all.hpsg.$DATE -rl -S rm-_d || exit 1
+# python3 scripts/extract_shrg_rules.py all.hpsg.$DATE -rl -d lexicalized -S rm-_d || exit 1
+
+# ==> 左偏的树
+# python3 scripts/extract_shrg_rules.py left.$DATE -rl -L cfg -S rm-_d -s to-left --fully-lexicalized
+
+# # ==> CxG with information struction
+# python3 extract_shrg_rules.py std.$DATE \
+#         --modified_trees \
+#         --extraction.detect_function construction \
+#         --extraction.remove_disconnected \
+#         --extraction.remove_null_semantic ignore_punct \
+#         --extraction.label_type cfg \
+#         --extraction.delexicalize \
+#         --num_workers 8
+
+# # ==> LxG with information struction
+# python3 extract_shrg_rules.py std.$DATE \
+#         --modified_trees output/grammars/std.$DATE.eds.construction.IS.delex.no_punct/train.modified_trees \
+#         --extraction.detect_function lexicalized \
+#         --extraction.remove_disconnected \
+#         --extraction.remove_null_semantic ignore_punct \
+#         --extraction.label_type cfg \
+#         --extraction.delexicalize \
+#         --num_workers 8
+
+# ==> CxG without information struction
+python3 extract_shrg_rules.py std.$DATE \
+        --modified_trees \
+        --extraction.modify_label rm-_d \
+        --extraction.detect_function construction \
+        --extraction.remove_disconnected \
+        --extraction.remove_null_semantic ignore_punct \
+        --extraction.label_type cfg \
+        --extraction.delexicalize \
+        --num_workers 8
+
+# ==> LxG without information struction
+# python3 extract_shrg_rules.py std.$DATE \
+#         --modified_trees output/grammars/std.$DATE.eds.construction.no_IS.delex.no_punct/train.modified_trees \
+#         --extraction.modify_label rm-_d \
+#         --extraction.detect_function lexicalized \
+#         --extraction.remove_disconnected \
+#         --extraction.remove_null_semantic ignore_punct \
+#         --extraction.label_type cfg \
+#         --extraction.delexicalize \
+#         --num_workers 8

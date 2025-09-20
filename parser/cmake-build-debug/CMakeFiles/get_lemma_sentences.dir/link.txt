@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++  -fPIC -include functional -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/get_lemma_sentences.dir/src/get_lemma_sentences.cpp.o CMakeFiles/get_lemma_sentences.dir/src/manager.cpp.o -o get_lemma_sentences  libshrg.a

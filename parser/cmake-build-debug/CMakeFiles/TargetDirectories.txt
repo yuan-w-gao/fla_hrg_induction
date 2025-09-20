@@ -1,0 +1,11 @@
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/shrg.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/generate.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/pyshrg_stubs.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/evaluate.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/run_em_viterbi.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/run_batch_em.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/run_online_em.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/add_original_sentences.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/get_lemma_sentences.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug/CMakeFiles/rebuild_cache.dir

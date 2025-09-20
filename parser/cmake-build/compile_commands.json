@@ -1,0 +1,170 @@
+[
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/include/bleu.cpp.o -c /Users/yuangao/graph_parser/parser/src/include/bleu.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/include/bleu.cpp",
+  "output": "CMakeFiles/shrg.dir/src/include/bleu.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/edsgraph.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/edsgraph.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/edsgraph.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/edsgraph.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/generator.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/generator.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/generator.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/generator.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_base.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_base.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_base.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_base.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_debug.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_debug.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_debug.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_debug.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_linear.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_linear.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_linear.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_linear.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_linear_base.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_linear_base.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_linear_base.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_linear_base.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_tree_base.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_base.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_base.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_tree_base.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_tree_index_v1.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_index_v1.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_index_v1.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_tree_index_v1.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_tree_index_v2.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_index_v2.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_index_v2.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_tree_index_v2.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_tree_v1.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_v1.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_v1.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_tree_v1.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_tree_v2.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_v2.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_tree_v2.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_tree_v2.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/parser_utils.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/parser_utils.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/parser_utils.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/parser_utils.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/synchronous_hyperedge_replacement_grammar.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/synchronous_hyperedge_replacement_grammar.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/synchronous_hyperedge_replacement_grammar.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/synchronous_hyperedge_replacement_grammar.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/tokens.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/tokens.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/tokens.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/tokens.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -fPIC -o CMakeFiles/shrg.dir/src/graph_parser/tree_decomposer.cpp.o -c /Users/yuangao/graph_parser/parser/src/graph_parser/tree_decomposer.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/graph_parser/tree_decomposer.cpp",
+  "output": "CMakeFiles/shrg.dir/src/graph_parser/tree_decomposer.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/generate.cpp.o -c /Users/yuangao/graph_parser/parser/src/generate.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/generate.cpp",
+  "output": "CMakeFiles/generate.dir/src/generate.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/manager.cpp.o -c /Users/yuangao/graph_parser/parser/src/manager.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/manager.cpp",
+  "output": "CMakeFiles/generate.dir/src/manager.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_base.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_base.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_base.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_base.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_utils.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_utils.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_utils.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_utils.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_debug.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_debug.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_debug.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_debug.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_viterbi.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_viterbi.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_viterbi.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_viterbi.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_evaluate/evaluate_tree.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_evaluate/evaluate_tree.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_evaluate/evaluate_tree.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_evaluate/evaluate_tree.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/find_derivations.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/find_derivations.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/find_derivations.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/find_derivations.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/generate.dir/src/em_framework/em_evaluate/eval_deriv.cpp.o -c /Users/yuangao/graph_parser/parser/src/em_framework/em_evaluate/eval_deriv.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/em_framework/em_evaluate/eval_deriv.cpp",
+  "output": "CMakeFiles/generate.dir/src/em_framework/em_evaluate/eval_deriv.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/evaluate.dir/src/evaluate.cpp.o -c /Users/yuangao/graph_parser/parser/src/evaluate.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/evaluate.cpp",
+  "output": "CMakeFiles/evaluate.dir/src/evaluate.cpp.o"
+},
+{
+  "directory": "/Users/yuangao/graph_parser/parser/cmake-build",
+  "command": "/usr/bin/clang++ -DBOOST_ALLOW_DEPRECATED_HEADERS -DBOOST_NO_CXX11_TEMPLATE_ALIASES -DBOOST_NO_CXX98_FUNCTION_BASE -D_GLIBCXX_USE_CXX11_ABI=0 -I/Users/yuangao/graph_parser/parser/third-party -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11 -I/Users/yuangao/graph_parser/parser/third-party/sparsehash-c11/sparsehash -I/Library/Developer/CommandLineTools/usr/include/c++/v1  -fPIC -include functional -g -std=c++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -o CMakeFiles/evaluate.dir/src/manager.cpp.o -c /Users/yuangao/graph_parser/parser/src/manager.cpp",
+  "file": "/Users/yuangao/graph_parser/parser/src/manager.cpp",
+  "output": "CMakeFiles/evaluate.dir/src/manager.cpp.o"
+}
+]

@@ -1,0 +1,132 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "shrg_graph_parser",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "add_original_sentences::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-add_original_sentences-Debug-dc4e368342de8774abb5.json",
+					"name" : "add_original_sentences",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "evaluate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-evaluate-Debug-cf403d0447e48f8bc7d6.json",
+					"name" : "evaluate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate-Debug-f6224cdbc876096dc355.json",
+					"name" : "generate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "get_lemma_sentences::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-get_lemma_sentences-Debug-fd9206c9b7c3610b7da0.json",
+					"name" : "get_lemma_sentences",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pyshrg_stubs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pyshrg_stubs-Debug-d876a730678c4e9c1f93.json",
+					"name" : "pyshrg_stubs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run_batch_em::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run_batch_em-Debug-a845da16625e9837ad1c.json",
+					"name" : "run_batch_em",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run_em_viterbi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run_em_viterbi-Debug-887f87f22d8c96c70019.json",
+					"name" : "run_em_viterbi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run_online_em::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run_online_em-Debug-5fd3c9c5d0bf7bfca21e.json",
+					"name" : "run_online_em",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shrg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shrg-Debug-b302eb77a75854a8b876.json",
+					"name" : "shrg",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/yuangao/fla_hrg_induction/parser/cmake-build-debug",
+		"source" : "/Users/yuangao/fla_hrg_induction/parser"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

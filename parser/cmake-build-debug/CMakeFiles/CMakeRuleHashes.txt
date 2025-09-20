@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+35af2debb2d22ca931d68bbd8881b8c6 CMakeFiles/pyshrg_stubs

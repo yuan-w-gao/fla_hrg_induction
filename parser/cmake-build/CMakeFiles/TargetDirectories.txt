@@ -1,0 +1,6 @@
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/shrg.dir
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/generate.dir
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/pyshrg_stubs.dir
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/evaluate.dir
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/edit_cache.dir
+/Users/yuangao/graph_parser/parser/cmake-build/CMakeFiles/rebuild_cache.dir
